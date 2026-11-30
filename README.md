@@ -7,8 +7,13 @@
 When your VAD decides the user stopped talking, the service sends `Finalize`, and the
 final transcript comes straight back, so turn-taking doesn't wait on a server-side pause.
 
-Saidwire is English-only. Pricing is $0.30 per audio hour, billed per second of audio
-sent. Get a key at [saidwire.com/dev](https://saidwire.com/dev).
+Saidwire is English-only. Pricing is $0.25 per audio hour, billed per second of audio
+sent, with 120 free hours and no card. Get a key at [saidwire.com/dev](https://saidwire.com/dev).
+
+**New to Pipecat?** Start from the
+[pipecat-saidwire-starter](https://github.com/SaidwireLLC/pipecat-saidwire-starter): a
+complete voice agent you can talk to in your browser in about 5 minutes. Building
+something on it? Email support@saidwire.com and your first month of usage is free.
 
 This package is built and maintained by Saidwire, the company that runs the service.
 
